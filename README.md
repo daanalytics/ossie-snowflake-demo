@@ -1,6 +1,8 @@
-# Apache Ossie + Snowflake Demo
+# Snowflake demo for Apache Ossie (incubating)
 
 Interactive Streamlit in Snowflake application demonstrating how **Apache Ossie** (Incubating) — the open semantic interchange specification under the Apache Software Foundation — maps to Snowflake's native Semantic Views.
+
+This independent demo is maintained by DaAnalytics. It is not an Apache Software Foundation product.
 
 ## Quick Start
 
@@ -33,6 +35,10 @@ snow app deploy
 ```
 
 `app.yml` creates `OSSIE_DEMO.ECOMMERCE.OSSIE_DEMO_SAR` and queries with `COMPUTE_WH`. After the first deploy, run the grants in `06_deploy_app_runtime.sql`. Open the service with `snow app open`. Locally, `npm run dev` uses `SNOWFLAKE_ACCOUNT`, `SNOWFLAKE_USER`, and `SNOWFLAKE_PASSWORD`, or `~/.snowflake/connections.toml`. The first four tabs do not need a connection; **With vs Without** does.
+
+## Git integration
+
+[04_git_integration.sql](04_git_integration.sql) configures public, read-only access by default. The optional PAT-authenticated workspace is for contributors who need to push from Snowsight.
 
 ## Files
 
@@ -78,3 +84,7 @@ Sign in when the window opens, wait until the app is visible, then press Enter i
 - [Apache Ossie Website](https://ossie.apache.org)
 - [Ossie Slack Workspace](https://join.slack.com/t/apache-ossie/shared_invite/zt-42i1xkgy8-7YQtKEDq7v~mceFmdiLhkA)
 - [Snowflake Semantic Views Documentation](https://docs.snowflake.com/en/sql-reference/sql/create-semantic-view)
+
+## License
+
+This repository is licensed under the [MIT License](LICENSE).
